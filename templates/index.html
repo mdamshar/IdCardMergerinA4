@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merge ID Cards to PDF</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; }
+        .container { border: 1px solid #ccc; padding: 20px; border-radius: 8px; background: #f9f9f9; }
+        h1 { text-align: center; color: #333; }
+        .form-group { margin-bottom: 20px; }
+        label { display: block; margin-bottom: 8px; font-weight: bold; }
+        input[type="file"] { display: block; width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; }
+        button { background-color: #007bff; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; }
+        button:hover { background-color: #0056b3; }
+        .info { margin-top: 20px; font-size: 0.9em; color: #666; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>ID Card Merger</h1>
+        <p>Upload a ZIP file containing your ID card images. The system will merge them into an A4 PDF with 10 cards per page (2 columns x 5 rows).</p>
+        
+        <form action="/" method="post" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="file">Select ZIP File:</label>
+                <input type="file" name="file" id="file" accept=".zip" required>
+            </div>
+            <button type="submit">Generate PDF</button>
+        </form>
+
+        <div class="info">
+            <p><strong>Note:</strong> Ensure your images are clear. Supported formats: JPG, PNG.</p>
+        </div>
+    </div>
+</body>
+</html>
